@@ -1,5 +1,6 @@
-secret.md
+
 # Logs
+secret.md
 logs
 *.log
 npm-debug.log*
